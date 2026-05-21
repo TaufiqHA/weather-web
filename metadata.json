@@ -1,0 +1,6 @@
+{
+  "name": "Weather Check",
+  "description": "A simple, fast, single-page weather application without account requirements. Uses Open-Meteo for accurate, free weather forecasts.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
